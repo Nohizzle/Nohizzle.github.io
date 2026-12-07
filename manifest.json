@@ -1,8 +1,9 @@
 {
   "name": "My Offline App",
   "short_name": "MyApp",
-  "start_url": "./index.html",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#121212"
+  "background_color": "#000000",
+  "theme_color": "#000000"
 }
